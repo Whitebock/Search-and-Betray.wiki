@@ -1,5 +1,5 @@
 The main menu of this game is the first contact point for the player.
-This menu was designed to be easily get edited.
+This menu was designed to get easily edited.
 
 ***
 Demonstration:
