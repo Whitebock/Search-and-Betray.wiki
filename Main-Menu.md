@@ -11,7 +11,7 @@ In the inspector you can add f.e.x new tabs to the Menu with drag and drop.
 
 ####Adding tabs
 To add an menu tab, you need just 2 things [Optional an AudioClip]. 
-A button that are reliable for activating the tab. And a panel, who represents the content of your tab (So the tab is a panel).
+A button which is reliable for activating the tab. And a panel, who represents the content of your tab (So the tab is a panel).
 
 Please make sure that your Panel has the tag "UITab" for central deactivation purposes.
 If you have finished your tab. You have to deactivate the panel-gameobject in the inspector.
