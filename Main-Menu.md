@@ -1,5 +1,3 @@
-# Main Menu
-
 The main menu of this game is the first contact point for the player.
 This menu was designed to be easily get edited.
 
