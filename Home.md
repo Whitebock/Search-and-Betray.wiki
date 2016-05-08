@@ -1,4 +1,4 @@
-# Combat in Candahar City wiki
+# Search and Betray wiki
 ***
-![CCC-Logo](http://fs5.directupload.net/images/160422/jxq6nrsv.png)
+![SAB-Logo](http://fs5.directupload.net/images/160422/jxq6nrsv.png)
 
