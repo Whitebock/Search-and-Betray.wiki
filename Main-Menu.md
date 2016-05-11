@@ -3,7 +3,7 @@ This menu was designed to get easily edited.
 
 ***
 Demonstration:
-![Image of the Menu](http://img4.imagetitan.com/img4/KdWjKsb5AR8QRhm/13/13_menudemo.png)
+![Image of the Menu](http://i.imgur.com/bmnEJwm.png)
 ***
 
 The MainMenuManagment.cs contains several structs, methods etc. for simplifying adding functions.
